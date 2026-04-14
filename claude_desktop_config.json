@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "nmmcp": {
+      "command": "/Users/girizarry/.local/bin/uv",
+      "args": [
+        "--directory",
+        "/Users/girizarry/nmmcp",
+        "run",
+        "nmmcp.py"
+      ]
+    }
+  },
+  "preferences": {
+    "coworkScheduledTasksEnabled": false,
+    "coworkWebSearchEnabled": true,
+    "ccdScheduledTasksEnabled": false,
+    "sidebarMode": "chat"
+  }
+}
