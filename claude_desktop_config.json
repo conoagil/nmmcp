@@ -1,10 +1,10 @@
 {
   "mcpServers": {
     "nmmcp": {
-      "command": "/Users/girizarry/.local/bin/uv",
+      "command": "/path/to/.local/bin/uv",
       "args": [
         "--directory",
-        "/Users/girizarry/nmmcp",
+        "/path/to/nmmcp",
         "run",
         "nmmcp.py"
       ]
