@@ -10,8 +10,8 @@ For this MCP server demo you work, you must get an API key from [https://develop
 
 The following screenshots show the effect adding Babel Street's pairwise name scoring to Claude via MCP. Asking whether Winstin Demetar Lincolnshire and Уиотнн Домотор Лиококьншир (literally, Uittnn Domotor Liocoknshire) where are the same name, Claude without dedicated name scoring incorrectly concludes they are the same name.
 
-![Claude without name scoring](/claude-without-name-scoring.png "Claude without name scoring")
+![Claude without name scoring](/claude-without-name-scoring.jpg "Claude without name scoring")
 
 With pairwise name scoring, Claude correctly concludes that they are not the same name.
 
-![Claude with name scoring](/claude-with-name-scoring.png "Claude with name scoring")
+![Claude with name scoring](/claude-with-name-scoring.jpg "Claude with name scoring")
